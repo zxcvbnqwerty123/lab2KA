@@ -1,0 +1,10 @@
+   | Примеры (Текст / Подстрока)  | Линейный | Б.-Мура | КМП | Р.-Карпа | Комментарии
+-------------------------------------------------------------------------------------------------------------------
+1  | ABCDEFGHIJKLMNOPQRSTUVWXYZ / ABC | 3        | 3       | 3   | 3        | Удачный: Поиск в начале
+2  | AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB / AAAAB | 240      | 52      | 99  | 5        | Красный: Худший случай для Линейного
+3  | QWERTYUIOPASDFGHJKLZXCVBNMQWERTYUIOPASDFGHJKLZXCVBNM / XYZ | 52       | 19      | 54  | 0        | Зеленый: Эффективность прыжков БМ
+4  | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa / aaaaa | 5        | 5       | 5   | 5        | КМП: Эффективен на повторяющихся префиксах
+5  | ABABABABABABABABABABABABABABABABABABABABABABABABAB / ABABABAB | 8        | 8       | 8   | 8        | Отсутствие вхождения
+6  | ABABABABABABABABABABABABABABABABABABABABABABABABABC / ABABABAB | 8        | 8       | 8   | 8        | Много частичных совпадений
+7  | ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz / ABCDEF | 6        | 6       | 6   | 6        | Коллизии хэшей для Рабина-Карпа
+8  | AAAAAAAABAAAAAAACAAAAAAADAAAAAAAEAAAAAAAF / AAB | 21       | 9       | 15  | 3        | Длинная подстрока - проверка на больших данных
